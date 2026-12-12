@@ -1,6 +1,6 @@
 # Shubham Farswan
 
-**Physics Researcher · Scientific Software Developer · Research Instrumentation**
+** Research Scholar IIT Delhi · Scientific Software Developer · Research Instrumentation**
 
 I work at the intersection of condensed matter physics, numerical computation, scientific instrumentation and software engineering. I am interested in building reliable research tools that connect physical models with experimental data.
 
